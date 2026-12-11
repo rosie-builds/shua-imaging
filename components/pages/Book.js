@@ -174,10 +174,19 @@ export default function Book() {
     setReference('');
   };
 
+  const formatDay = (iso) => {
+    const d = days.find((x) => x.iso === iso);
+    if (!d) return iso;
+    return `${weekdayShort[lang][d.weekday]} ${d.day} ${monthNames[lang][d.month]}`;
+  };
+
   const summaryRows = [
     { label: t(copy.bookPage.scan), value: service ? t({ en: service.en, ar: service.ar }) : '—' },
     { label: t(copy.bookPage.center), value: center ? t(center.name) : '—' },
-    { label: t(copy.bookPage.when), value: date && time ? `${date} · ${time}` : '—' },
+    {
+      label: t(copy.bookPage.when),
+      value: date && time ? `${formatDay(date)} · ${time}` : '—',
+    },
     { label: t(copy.bookPage.who), value: form.name || '—' },
   ];
 
