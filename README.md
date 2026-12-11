@@ -51,7 +51,7 @@ All content lives in `lib/data.js` and `lib/copy.js`, so a real center network c
 
 - **Home, desktop (English):** ![Home page in English on desktop](screenshots/home-desktop-en.jpg)
 - **Home, desktop (Arabic):** ![Home page in Arabic on desktop](screenshots/home-desktop-ar.jpg)
-- **Home, mobile (English):** ![Home page in English on mobile](screenshots/home-mobile-en.jpg)
-- **Home, mobile (Arabic):** ![Home page in Arabic on mobile](screenshots/home-mobile-ar.jpg)
+- **Home, mobile (English):** ![Home page in English on mobile](screenshots/home-mobile-en.png)
+- **Home, mobile (Arabic):** ![Home page in Arabic on mobile](screenshots/home-mobile-ar.png)
 - **Centers directory:** ![Centers directory page](screenshots/centers-desktop-en.jpg)
 - **Booking flow:** ![Booking flow page](screenshots/booking-desktop-en.jpg)

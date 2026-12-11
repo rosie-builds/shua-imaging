@@ -2421,12 +2421,22 @@ html[dir='rtl'] .demo-notice strong {
     padding-inline: 18px;
   }
 
+  /* Keep the control pair physically left and the logo physically right in both languages. */
   .header-inner {
+    direction: ltr;
     gap: 10px;
   }
 
+  .brand {
+    order: 2;
+    margin-left: auto;
+  }
+
   .header-actions {
-    gap: 6px;
+    order: 1;
+    direction: ltr;
+    flex-direction: row-reverse;
+    gap: 8px;
   }
 
   .brand-text em {
