@@ -55,8 +55,11 @@ export default function Header() {
 
         <div className="header-actions">
           <button type="button" className="lang-toggle" onClick={toggle} aria-label={t(copy.langToggle)}>
-            <span className={lang === 'en' ? 'is-on' : ''}>EN</span>
-            <span className={lang === 'ar' ? 'is-on' : ''} lang="ar">ع</span>
+            <span className="lang-label">{t(copy.langToggle)}</span>
+            <svg className="lang-globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+            </svg>
           </button>
           <Link href="/book" className="btn btn-primary btn-sm header-book">
             {t(copy.nav.book)}
@@ -68,6 +71,7 @@ export default function Header() {
             aria-expanded={open}
             aria-label={open ? 'Close menu' : 'Open menu'}
           >
+            <span />
             <span />
             <span />
           </button>

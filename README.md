@@ -9,7 +9,7 @@ Built as a portfolio piece. **Every center, address, phone number, price, hour, 
 - Next.js 15 (App Router), static export (`output: 'export'`)
 - framer-motion for scroll reveals, staggered cards, counters, hover states, parallax and page transitions (all respect `prefers-reduced-motion`)
 - Installable PWA: web manifest, generated icons, service worker with an offline fallback page
-- Bilingual copy with an EN / ع toggle, full RTL layout, Arabic typography (Cairo) and logical CSS properties throughout
+- Bilingual copy with a full-word language toggle, full RTL layout, Arabic typography (Cairo) and logical CSS properties throughout
 - Deployed to GitHub Pages (`gh-pages` branch)
 
 ## Run locally
@@ -46,3 +46,12 @@ public/         generated imagery, icons, manifest, service worker
 ```
 
 All content lives in `lib/data.js` and `lib/copy.js`, so a real center network could be swapped in without touching the components.
+
+## Screenshots
+
+- **Home, desktop (English):** ![Home page in English on desktop](screenshots/home-desktop-en.jpg)
+- **Home, desktop (Arabic):** ![Home page in Arabic on desktop](screenshots/home-desktop-ar.jpg)
+- **Home, mobile (English):** ![Home page in English on mobile](screenshots/home-mobile-en.jpg)
+- **Home, mobile (Arabic):** ![Home page in Arabic on mobile](screenshots/home-mobile-ar.jpg)
+- **Centers directory:** ![Centers directory page](screenshots/centers-desktop-en.jpg)
+- **Booking flow:** ![Booking flow page](screenshots/booking-desktop-en.jpg)
